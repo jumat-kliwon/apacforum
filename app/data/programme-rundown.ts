@@ -91,7 +91,7 @@ export const PROGRAMME: ProgrammeDay[] = [
         time: '09.05–09.30',
         title: 'ACADEMIC KEYNOTE — THE FUTURE OF TRUST IN ASEAN:',
         details: ['Why Communication, Knowledge and Institutions Matter'],
-        speakers: ['Rector of UMSU, Medan.']
+        speakers: ['Rector of Satya Terra Bhineka University, Medan.']
       },
       {
         time: '09.30–10.30',
@@ -100,7 +100,7 @@ export const PROGRAMME: ProgrammeDay[] = [
         speakers: [
           'Academician from Malaysia / Singapore.',
           'CEO NoLimit, Aqsath Rasyid Naradhipa.',
-          'Academician from UMSU.',
+          'Academician from Satya Terra Bhineka University.',
           'Mrs Anne Purba, VP Corporate Communication KAI.'
         ]
       },
@@ -124,7 +124,7 @@ export const PROGRAMME: ProgrammeDay[] = [
       { time: '14.00–16.45', title: 'APCR AWARDS ON TRUST & REPUTATION LEADERSHIP', details: ['Based on data + research + expert panel.'], group: true },
       { time: '14.00–14.10', title: 'Cultural Opening Performance' },
       { time: '14.10–14.15', title: 'Welcome Remarks', speakers: ['Founder & CEO PR INDONESIA / Initiator APCR.'] },
-      { time: '14.15–14.30', title: 'Academic Home: Why Trust Matters for ASEAN', speakers: ['Rector of UMSU, Medan.'] },
+      { time: '14.15–14.30', title: 'Academic Home: Why Trust Matters for ASEAN', speakers: ['Rector of Satya Terra Bhineka University, Medan.'] },
       {
         time: '14.30–16.00',
         title: 'APCR Trust & Reputation Leadership Recognition',
